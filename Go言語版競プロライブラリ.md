@@ -8,4 +8,4 @@ Go言語で作成した競技プログラミング用ライブラリの説明用
 
 作成した各関数のページはこちら
 
-- [二分探索](./golang/BinarySearch.md)
+- [二分探索](./golang/BinarySearch)
