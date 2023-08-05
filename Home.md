@@ -1,1 +1,12 @@
-Welcome to the Programming-Contests wiki!
+# Programming-Contests wiki
+
+## wikiについて
+
+laziが競技プログラミングで使った関数群や実装、ライブラリの説明などを書いていくページです。
+
+### ライブラリについて
+
+競技プログラミングの問題を解くために関数やクラス・構造体を作成しています。
+作成したプログラムについての簡単なリファレンスを書いているため、適宜確認してください（主に自分）
+
+- [Go言語版競プロライブラリ](https://github.com/newbie1111/Programming-Contests/wiki/Go%E8%A8%80%E8%AA%9E%E7%89%88%E7%AB%B6%E3%83%97%E3%83%AD%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA)
